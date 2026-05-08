@@ -148,16 +148,19 @@ python cli.py order --symbol BTCUSDT --side BUY --type MARKET --quantity 0.002 -
 Send this order to the testnet? [Y/n]: y
 
 ━━━ Order response ━━━
-  orderId          5827341928
-  clientOrderId    x-Cb7ytekJ8e9f
+  orderId          13121515589
+  clientOrderId    6jtHNYfuThat6QDHLRVlUo
   symbol           BTCUSDT
   side             BUY
   type             MARKET
-  status           FILLED
-  origQty          0.002
-  executedQty      0.002
-  avgPrice         103847.20000
-  updateTime       1746713333472
+  status           NEW
+  origQty          0.0020
+  executedQty      0.0000
+  avgPrice         0.00
+  price            0.00
+  stopPrice        0.00
+  timeInForce      GTC
+  updateTime       1778267531637
 
 ✓ Order submitted successfully
   Full response logged to logs/bot.log
@@ -170,8 +173,8 @@ Send this order to the testnet? [Y/n]: y
 All requests, responses, and errors are written to `logs/bot.log` with the format:
 
 ```
-2026-05-08 14:22:13 | INFO     | bot.client | REQUEST new_order params={'symbol': 'BTCUSDT', ...}
-2026-05-08 14:22:13 | INFO     | bot.client | RESPONSE new_order body={'orderId': ..., 'status': 'FILLED', ...}
+2026-05-08 20:12:11 | INFO     | bot.client | REQUEST new_order params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.002'}
+2026-05-08 20:12:11 | INFO     | bot.client | RESPONSE new_order body={'orderId': 13121515589, 'symbol': 'BTCUSDT', 'status': 'NEW', ...}
 ```
 
 The log file rotates at 1 MB and keeps 5 backups. API keys and signatures are scrubbed by a logging filter before any record is written, so it's safe to share log files for debugging.
