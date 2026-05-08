@@ -1,0 +1,21 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Logs (keep folder, ignore content except samples)
+logs/*.log
+!logs/sample_market.log
+!logs/sample_limit.log
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
