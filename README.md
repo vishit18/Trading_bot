@@ -8,13 +8,13 @@ Built around a clean separation between the API client, order logic, input valid
 
 ## Features
 
-- ✅ **MARKET** and **LIMIT** orders (BUY/SELL) on Binance Futures Testnet (USDT-M)
-- ✅ Strict input validation with helpful error messages
-- ✅ Structured logging to `logs/bot.log` (rotating, 1 MB × 5 files)
-- ✅ API key / signature redaction in logs
-- ✅ Click-based CLI with confirmation prompts and coloured output
-- ✅ Bonus: **STOP_LIMIT** order type
-- ✅ 21 unit tests covering the validators
+-  **MARKET** and **LIMIT** orders (BUY/SELL) on Binance Futures Testnet (USDT-M)
+-  Strict input validation with helpful error messages
+-  Structured logging to `logs/bot.log` (rotating, 1 MB × 5 files)
+-  API key / signature redaction in logs
+-  Click-based CLI with confirmation prompts and coloured output
+-  Bonus: **STOP_LIMIT** order type
+-  21 unit tests covering the validators
 
 ---
 
